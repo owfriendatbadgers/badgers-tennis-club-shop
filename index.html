@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Badgers Tennis Club Merchandise Store</title>
+
+https://fonts.googleapis.com
+
+<link rel="preconnect" href="httpsk rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;swap
+
+<style>
+
+:root{
+    --black:#111111;
+    --charcoal:#222222;
+    --light:#f6f6f6;
+    --white:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--light);
+    color:#222;
+}
+
+.hero{
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-family:'Montserrat',sans-serif;
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:1.1rem;
+}
+
+.cart{
+    position:fixed;
+    top:20px;
+    right:20px;
+    background:#111;
+    color:#fff;
+    padding:12px 20px;
+    border-radius:30px;
+    z-index:999;
+    font-weight:600;
+}
+
+.container{
+    max-width:1400px;
+    margin:auto;
+    padding:30px;
+}
+
+.customer-card{
+    background:#fff;
+    padding:25px;
+    border-radius:12px;
+    margin-bottom:25px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.customer-card h2{
+    margin-bottom:20px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.layout{
+    display:grid;
+    grid-template-columns:2fr 350px;
+    gap:30px;
+}
+
+.products{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.product{
+    background:#fff;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+    transition:.3s ease;
+}
+
+.product:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.product h2{
+    margin-bottom:5px;
+}
+
+.price{
+    margin-bottom:20px;
+    font-weight:700;
+}
+
+.gallery{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+    overflow:hidden;
+}
+
+.gallery img{
+    width:220px;
+    border-radius:10px;
+    border:1px solid #ddd;
+    transition:transform .35s ease;
+    cursor:zoom-in;
+}
+
+.gallery img:hover{
+    transform:scale(1.15);
+}
+
+
+.controls{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+label{
+    display:block;
+    margin-bottom:5px;
+    font-weight:600;
+    font-size:.9rem;
+}
+
+select{
+    width:100%;
+    padding:10px;
+    border-radius:8px;
+}
+
+.summary{
+    background:#fff;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+    position:sticky;
+    top:20px;
+    height:fit-content;
+}
+
+.summary h2{
+    margin-bottom:20px;
+}
+
+.total{
+    border-top:2px solid #ddd;
+    padding-top:15px;
+    margin-top:15px;
+    font-size:1.2rem;
+    font-weight:bold;
+}
+
+button{
+    background:#111;
+    color:white;
+    border:none;
+    padding:14px 22px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-top:10px;
+    font-weight:600;
+}
+
+button:hover{
+    background:#333;
+}
+
+.success{
+    display:none;
+    margin-top:15px;
+    background:#d4edda;
+    padding:15px;
+    border-radius:8px;
+}
+
+.back-top{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    font-size:18px;
+}
+
+@media(max-width:1000px){
+
+.layout{
+    grid-template-columns:1fr;
+}
+
+.summary{
+    position:relative;
+}
+
+.gallery img{
+    width:100%;
+    max-width:350px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="cart">
+🛒 <span id="cartCount">0</span>
+</div>
+
+<section class="hero">
+<h1>BADGERS TENNIS CLUB</h1>
+<p>Official Club Merchandise Store</p>
+</section>
+
+<div class="container">
+
+<div class="customer-card">
+<h2>Your Details</h2>
+
+<input
+type="text"
+id="memberName"
+placeholder="Member Name"
+required>
+
+<input
+type="email"
+id="email"
+placeholder="Email Address"
+required>
+</div>
+
+<div class="layout">
+
+<div class="products">
+
+<!-- HOODY -->
+
+<div class="product">
+
+<h2>Badgers Embroidered Hoody</h2>
+``
+
+<div class="price">
+£60 + VAT (£72 Inc VAT)
+</div>
+
+<div class="gallery">
+    <img src="hoody-front.png" alt="Badgers Embroidered Hoody Front">
+    <img src="hoody-back.png" alt="Badgers Embroidered Hoody Back">
+</div>
+
+``
+
+<div class="controls">
+
+<div>
+<label>Size</label>
+<select id="hoodySize" onchange="updateOrder()">
+<option>XXS</option>
+<option>XS</option>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+<option>XXL</option>
+<option>XXXL</option>
+</select>
+</div>
+
+<div>
+<label>Quantity</label>
+<select id="hoodyQty" onchange="updateOrder()">
+<option value="0">0</option>
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+<option value="5">5</option>
+</select>
+</div>
+
+</div>
+
+</div>
+
+<!-- WHITE SHIRT -->
+
+<div class="product">
+
+<h2>White Shirt w/ Black Badgers Logo</h2>
+
+<div class="price">
+£20 + VAT (£24 Inc VAT)
+</div>
+
+<div class="gallery">
+    <img src="white-front.png" alt="White Shirt w/ Black Badgers Logo Front">
+    <img src="white-back.png" alt="White Shirt w/ Black Badgers Logo Back">
+</div>
+
+</div>
+
+
+<div class="controls">
+
+<div>
+<label>Size</label>
+<select id="whiteSize" onchange="updateOrder()">
+<option>XXS</option>
+<option>XS</option>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+<option>XXL</option>
+<option>XXXL</option>
+</select>
+</div>
+
+<div>
+<label>Quantity</label>
+<select id="whiteQty" onchange="updateOrder()">
+<option value="0">0</option>
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+<option value="5">5</option>
+</select>
+</div>
+
+</div>
+
+</div>
+
+<!-- BLACK SHIRT -->
+
+<div class="product">
+
+<h2>Black Shirt w/ White Badgers Logo</h2>
+
+<div class="price">
+£20 + VAT (£24 Inc VAT)
+</div>
+
+<div class="gallery">
+    <img src="black-front.png" alt="Black Shirt w/ White Badgers Logo Front">
+    <img src="black-back.png" alt="Black Shirt w/ White Badgers Logo Back">
+</div>
+
+
+
+<div class="controls">
+
+<div>
+<label>Size</label>
+<select id="blackSize" onchange="updateOrder()">
+<option>XXS</option>
+<option>XS</option>
+<option>S</option>
+<option>M</option>
+<option>L</option>
+<option>XL</option>
+<option>XXL</option>
+<option>XXXL</option>
+</select>
+</div>
+
+<div>
+<label>Quantity</label>
+<select id="blackQty" onchange="updateOrder()">
+<option value="0">0</option>
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+<option value="5">5</option>
+</select>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="summary">
+
+<h2>Order Summary</h2>
+
+<div id="summaryContent">
+No items selected.
+</div>
+
+<div class="total">
+Total: £<span id="grandTotal">0.00</span>
+</div>
+
+
+
+<script>
+
+const WEB_APP_URL =
+"https://script.google.com/macros/s/AKfycbz8B1iZMfPYXlQiEj3FIoCkoYsfkFDToNtKhydKul_GOsdYAHEOhMKiKP6btcfE8be3/exec";
+
+function updateOrder(){
+
+const h=parseInt(document.getElementById("hoodyQty").value);
+const w=parseInt(document.getElementById("whiteQty").value);
+const b=parseInt(document.getElementById("blackQty").value);
+
+const subtotal=(h*60)+(w*20)+(b*20);
+const vat=subtotal*0.20;
+const total=subtotal+vat;
+
+document.getElementById("cartCount").textContent=h+w+b;
+
+let summary="";
+
+if(h>0){
+summary += `Hoody (${document.getElementById("hoodySize").value}) × ${h}<br>`;
+}
+
+if(w>0){
+summary += `White Shirt (${document.getElementById("whiteSize").value}) × ${w}<br>`;
+}
+
+if(b>0){
+summary += `Black Shirt (${document.getElementById("blackSize").value}) × ${b}<br>`;
+}
+
+summary += `<hr>
+Subtotal: £${subtotal.toFixed(2)}<br>
